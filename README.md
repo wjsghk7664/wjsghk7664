@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wjsghk7664/cudaxceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20(sm__61..sm__121a)-FC5401?style=flat-square" alt="CUDAXceed Unified Hub" /></a>
+  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20(sm__61..sm__121a)-FC5401?style=flat-square" alt="CUDAXceed Unified Hub" /></a>
   <a href="https://huggingface.co/karwin7664"><img src="https://img.shields.io/badge/HuggingFace-karwin7664-F59E0B?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="HuggingFace karwin7664" /></a>
   <img src="https://img.shields.io/badge/Stack-C%2B%2B20%20%C2%B7%20CUDA%20%C2%B7%20PTX-050C33?style=flat-square" alt="Stack C++20 CUDA PTX" />
   <img src="https://img.shields.io/badge/Workloads-MoE%20%C2%B7%20Dense%2FVLM%20%C2%B7%20Video-0D9488?style=flat-square" alt="Workloads MoE Dense VLM Video" />
@@ -19,14 +19,14 @@
 
 <br />
 
-Independent systems engineer (`wjsghk7664`) building the **Xceed** ecosystem — anchored by **[CUDAXceed](https://github.com/wjsghk7664/cudaxceed)** as the canonical all-architecture **C++20 / CUDA** upstream hub, alongside microarchitecture-specialized **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, and **Blackwell (`sm_120a`/`sm_121a`)** engines, Tensor-Core native quantization codecs, and silicon-level GPU tooling.
+Independent systems engineer (`wjsghk7664`) building the **Xceed** ecosystem — anchored by **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** as the canonical all-architecture **C++20 / CUDA** upstream hub, alongside microarchitecture-specialized **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, and **Blackwell (`sm_120a`/`sm_121a`)** engines, Tensor-Core native quantization codecs, and silicon-level GPU tooling.
 
 ---
 
-### Unified Upstream Hub — [CUDAXceed](https://github.com/wjsghk7664/cudaxceed)
+### Unified Upstream Hub — [CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)
 
 > **Start here for the unified all-architecture engine (`vx` suite).**  
-> **[CUDAXceed](https://github.com/wjsghk7664/cudaxceed)** is the central hub of the Xceed ecosystem, unifying **NVIDIA Pascal (`sm_61`) through Blackwell (`sm_121a`)** and **both MoE/Hybrid and Universal Dense/VLM** models into one upstream C++20/CUDA codebase.
+> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** is the central hub of the Xceed ecosystem, unifying **NVIDIA Pascal (`sm_61`) through Blackwell (`sm_121a`)** and **both MoE/Hybrid and Universal Dense/VLM** models into one upstream C++20/CUDA codebase.
 
 | Dimension | Highlights |
 | :--- | :--- |
@@ -38,7 +38,7 @@ Independent systems engineer (`wjsghk7664`) building the **Xceed** ecosystem —
 
 ### Specialized Architecture Engines
 
-Prefer a lean, single-generation binary or independent video diffusion engine? Every LLM/VLM engine below pairs directly with **[CUDAXceed](https://github.com/wjsghk7664/cudaxceed)**:
+Prefer a lean, single-generation binary or independent video diffusion engine? Every LLM/VLM engine below pairs directly with **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**:
 
 | Engine | Target Architecture &amp; GPUs | Workload | Formats &amp; Acceleration | Verified Highlights |
 | :--- | :--- | :--- | :--- | :--- |

@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wjsghk7664/cudaxceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20(sm__61..sm__121a)-FC5401?style=flat-square" alt="CUDAXceed 통합 허브" /></a>
+  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20(sm__61..sm__121a)-FC5401?style=flat-square" alt="CUDAXceed 통합 허브" /></a>
   <a href="https://huggingface.co/karwin7664"><img src="https://img.shields.io/badge/HuggingFace-karwin7664-F59E0B?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="HuggingFace karwin7664" /></a>
   <img src="https://img.shields.io/badge/Stack-C%2B%2B20%20%C2%B7%20CUDA%20%C2%B7%20PTX-050C33?style=flat-square" alt="Stack C++20 CUDA PTX" />
   <img src="https://img.shields.io/badge/Workloads-MoE%20%C2%B7%20Dense%2FVLM%20%C2%B7%20Video-0D9488?style=flat-square" alt="Workloads MoE Dense VLM Video" />
@@ -19,14 +19,14 @@
 
 <br />
 
-전 아키텍처 통합 업스트림 허브인 **[CUDAXceed](https://github.com/wjsghk7664/cudaxceed)**를 중심축으로, NVIDIA **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, **Blackwell (`sm_120a`/`sm_121a`)** 특화 **C++20 / CUDA** 추론 엔진, Tensor Core 네이티브 양자화 코덱, 하드웨어 진단·제어 도구를 개발하는 **Xceed** 생태계(`wjsghk7664`)입니다.
+전 아키텍처 통합 업스트림 허브인 **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**를 중심축으로, NVIDIA **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, **Blackwell (`sm_120a`/`sm_121a`)** 특화 **C++20 / CUDA** 추론 엔진, Tensor Core 네이티브 양자화 코덱, 하드웨어 진단·제어 도구를 개발하는 **Xceed** 생태계(`wjsghk7664`)입니다.
 
 ---
 
-### 통합 업스트림 허브 — [CUDAXceed](https://github.com/wjsghk7664/cudaxceed)
+### 통합 업스트림 허브 — [CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)
 
 > **전 아키텍처 통합 추론 엔진(`vx` 스위트)은 여기서 시작하세요.**  
-> **[CUDAXceed](https://github.com/wjsghk7664/cudaxceed)**는 **NVIDIA Pascal(`sm_61`)부터 Blackwell(`sm_121a`)**까지 모든 GPU 세대와 **MoE/하이브리드 및 범용 Dense/VLM** 모델을 하나의 C++20/CUDA 업스트림 코드베이스로 통합한 Xceed 생태계의 공식 본체입니다.
+> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**는 **NVIDIA Pascal(`sm_61`)부터 Blackwell(`sm_121a`)**까지 모든 GPU 세대와 **MoE/하이브리드 및 범용 Dense/VLM** 모델을 하나의 C++20/CUDA 업스트림 코드베이스로 통합한 Xceed 생태계의 공식 본체입니다.
 
 | 항목 | 핵심 내용 |
 | :--- | :--- |
@@ -38,7 +38,7 @@
 
 ### 아키텍처 특화 파생 엔진
 
-특정 GPU 세대에 맞춘 경량 전용 바이너리나 독립 비디오 확산 엔진이 필요하다면 아래 특화 저장소를 선택할 수 있습니다. 모든 LLM/VLM 파생 엔진은 **[CUDAXceed](https://github.com/wjsghk7664/cudaxceed)**와 직접 연동됩니다.
+특정 GPU 세대에 맞춘 경량 전용 바이너리나 독립 비디오 확산 엔진이 필요하다면 아래 특화 저장소를 선택할 수 있습니다. 모든 LLM/VLM 파생 엔진은 **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**와 직접 연동됩니다.
 
 | 엔진 | 대상 아키텍처 &amp; GPU | 워크로드 | 포맷 &amp; 가속 기술 | 주요 검증 성능 |
 | :--- | :--- | :--- | :--- | :--- |
