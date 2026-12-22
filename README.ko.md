@@ -19,20 +19,27 @@
 
 <br />
 
-전 아키텍처 통합 업스트림 허브인 **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**를 중심축으로, NVIDIA **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, **Blackwell (`sm_120a`/`sm_121a`)** 특화 **C++20 / CUDA** 추론 엔진, Tensor Core 네이티브 양자화 코덱, 하드웨어 진단·제어 도구를 개발하는 **Xceed** 생태계(`wjsghk7664`)입니다.
+전 아키텍처 통합 업스트림 허브 **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**를 중심축으로 **C++20 / CUDA** 추론 생태계를 개발하는 **Xceed**(`wjsghk7664`)입니다.
+
+NVIDIA **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, **Blackwell (`sm_120a`/`sm_121a`)** 특화 엔진, Tensor Core 네이티브 양자화 코덱, 실리콘 수준 하드웨어 진단·제어 도구를 함께 제공합니다.
 
 ---
 
 ### 통합 업스트림 허브 — [CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)
 
-> **전 아키텍처 통합 추론 엔진(`vx` 스위트)은 여기서 시작하세요.**  
-> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**는 **NVIDIA Pascal(`sm_61`)부터 Blackwell(`sm_121a`)**까지 모든 GPU 세대와 **MoE/하이브리드 및 범용 Dense/VLM** 모델을 하나의 C++20/CUDA 업스트림 코드베이스로 통합한 Xceed 생태계의 공식 본체입니다.
+> **전 아키텍처 통합 추론 엔진(`vx` 스위트)은 여기서 시작하세요.**
+>
+> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**는 **NVIDIA Pascal(`sm_61`)부터 Blackwell(`sm_121a`)**까지 **MoE/하이브리드 및 범용 Dense/VLM** 모델을 하나의 업스트림 C++20/CUDA 코드베이스로 통합한 공식 본체입니다.
 
 | 항목 | 핵심 내용 |
 | :--- | :--- |
-| **단일 표준 스위트 &amp; 지원 모델** | 단일 **`vx`** 바이너리 스위트(`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`)로 **MoE/하이브리드**(`Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Mistral 5 95B`, `Gemma 4 26B-A4B`, `DeepSeek-V4.1`)와 **범용 Dense/VLM**(`Muse-Glimmer-30B`, `Gemma 2/3/4`, `Llama 3/3.3`, `Qwen 2.5/3`, `Phi-3/4`, `EXAONE`)을 자동 라우팅합니다. |
-| **2-Tier 상시 실행 보장** | 단일 팻 바이너리(`volta` + `ampere` + `blackwell` + `portable`)가 런타임 SM에 맞춰 자동 디스패치됩니다. 전용 커널이 있는 조합은 **`⭐ 네이티브 특화`**, 순차 확장 중인 조합도 **`✅ 포터블 호환`**으로 즉시 실행됩니다(`vx arch-matrix`). |
-| **허브-앤-스포크 포크 프로필** | `CX_ARCH_PACKS × CX_MODEL_SCOPE` 2축 빌드(`-DCX_FORK_PROFILE=voltaxceed\|amperexceed\|blackwellxceed\|*-dense`)로 **6종 특화 파생 프로필**을 깔끔히 생성하며, 포크에서 개발된 커널 최적화가 충돌 없이 업스트림으로 합류합니다. |
+| **단일 표준 `vx` 스위트** | 단일 바이너리 스위트(`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`)로 모델 자동 라우팅. |
+| **MoE / 하이브리드 지원** | `Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Mistral 5 95B`, `Gemma 4 26B-A4B`, `DeepSeek-V4.1`. |
+| **범용 Dense / VLM 지원** | `Muse-Glimmer-30B`, `Gemma 2/3/4`, `Llama 3/3.3`, `Qwen 2.5/3`, `Phi-3/4`, `EXAONE`. |
+| **2-Tier 상시 실행 보장** | 팻 바이너리(`volta`+`ampere`+`blackwell`+`portable`)가 런타임 SM별 분기: **`⭐ 네이티브 특화`** 또는 **`✅ 포터블 호환`**(`vx arch-matrix`). |
+| **허브-앤-스포크 포크 프로필** | `CX_ARCH_PACKS × CX_MODEL_SCOPE`(`-DCX_FORK_PROFILE=voltaxceed\|amperexceed\|blackwellxceed\|*-dense`)로 **6종 파생 프로필** 생성. |
+
+- 특화 포크에서 개발된 마이크로아키텍처 커널 최적화는 충돌 없이 업스트림 **CUDAXceed**로 합류합니다.
 
 ---
 
@@ -64,7 +71,8 @@
 
 ### 사전 양자화 모델 허브
 
-바로 실행 가능한 **`VTQ 1.0`**, **`FITQ 1.0`**, **`FITQ-128`**, **`NVFP4+VTQ`** 번들과 **`DFlash` / `DFlash-2` / `DMTP`** 스페큘레이티브 드래프터를 HuggingFace에서 제공합니다.  
+바로 실행 가능한 **`VTQ 1.0`**, **`FITQ 1.0`**, **`FITQ-128`**, **`NVFP4+VTQ`** 번들과 **`DFlash` / `DFlash-2` / `DMTP`** 스페큘레이티브 드래프터를 HuggingFace에서 제공합니다.
+
 &rarr; **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
 
 ---

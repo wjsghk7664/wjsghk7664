@@ -19,20 +19,27 @@
 
 <br />
 
-Independent systems engineer (`wjsghk7664`) building the **Xceed** ecosystem — anchored by **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** as the canonical all-architecture **C++20 / CUDA** upstream hub, alongside microarchitecture-specialized **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, and **Blackwell (`sm_120a`/`sm_121a`)** engines, Tensor-Core native quantization codecs, and silicon-level GPU tooling.
+Independent systems engineer (`wjsghk7664`) building the **Xceed** ecosystem — anchored by **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** as the canonical all-architecture **C++20 / CUDA** upstream hub.
+
+Includes specialized **Volta (`sm_70`)**, **Ampere (`sm_80`/`sm_86`)**, and **Blackwell (`sm_120a`/`sm_121a`)** engines, Tensor-Core native quantization codecs, and silicon-level GPU tooling.
 
 ---
 
 ### Unified Upstream Hub — [CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)
 
-> **Start here for the unified all-architecture engine (`vx` suite).**  
-> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** is the central hub of the Xceed ecosystem, unifying **NVIDIA Pascal (`sm_61`) through Blackwell (`sm_121a`)** and **both MoE/Hybrid and Universal Dense/VLM** models into one upstream C++20/CUDA codebase.
+> **Start here for the unified all-architecture engine (`vx` suite).**
+>
+> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** unifies **NVIDIA Pascal (`sm_61`) through Blackwell (`sm_121a`)** across **MoE/Hybrid and Universal Dense/VLM** models in one upstream C++20/CUDA codebase.
 
 | Dimension | Highlights |
 | :--- | :--- |
-| **Canonical Suite & Scope** | Single **`vx`** binary suite (`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`) auto-routing **MoE/Hybrid** (`Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Mistral 5 95B`, `Gemma 4 26B-A4B`, `DeepSeek-V4.1`) and **Universal Dense/VLM** (`Muse-Glimmer-30B`, `Gemma 2/3/4`, `Llama 3/3.3`, `Qwen 2.5/3`, `Phi-3/4`, `EXAONE`). |
-| **2-Tier Always-Runnable Guarantee** | Multi-pack fat binary (`volta` + `ampere` + `blackwell` + `portable`) dispatches by runtime SM — **`⭐ Native Specialized`** PTX/SASS where tuned, **`✅ Portable Compat`** everywhere else (`vx arch-matrix`). |
-| **Hub-and-Spoke Fork Profiles** | Builds all **6 specialized fork profiles** (`-DCX_FORK_PROFILE=voltaxceed\|amperexceed\|blackwellxceed\|*-dense`) cleanly via `CX_ARCH_PACKS × CX_MODEL_SCOPE`; microarchitecture kernels developed in forks merge back upstream with zero conflicts. |
+| **Canonical `vx` Suite** | Single binary suite (`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`) with automatic model routing. |
+| **MoE / Hybrid Scope** | `Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Mistral 5 95B`, `Gemma 4 26B-A4B`, `DeepSeek-V4.1`. |
+| **Universal Dense / VLM** | `Muse-Glimmer-30B`, `Gemma 2/3/4`, `Llama 3/3.3`, `Qwen 2.5/3`, `Phi-3/4`, `EXAONE`. |
+| **2-Tier Always-Runnable** | Fat binary (`volta`+`ampere`+`blackwell`+`portable`) dispatches by SM: **`⭐ Native Specialized`** PTX/SASS or **`✅ Portable Compat`** (`vx arch-matrix`). |
+| **Hub-and-Spoke Forks** | Builds **6 fork profiles** (`-DCX_FORK_PROFILE=voltaxceed\|amperexceed\|blackwellxceed\|*-dense`) via `CX_ARCH_PACKS × CX_MODEL_SCOPE`. |
+
+- Microarchitecture kernels developed in specialized forks merge back upstream into **CUDAXceed** with zero conflicts.
 
 ---
 
@@ -55,16 +62,17 @@ Prefer a lean, single-generation binary or independent video diffusion engine? E
 
 | Project | Domain | Summary |
 | :--- | :--- | :--- |
-| **[VTQ](https://github.com/wjsghk7664/VTQ)** | Quantization Format | Clean-room **VTQ 1.0** Tensor-Core lattice quantization spec (`FORMAT.md`), header-only C++17/CUDA `sm_70` codec &amp; multi-GPU GGUF v3 converter (`Apache-2.0`) |
+| **[VTQ](https://github.com/wjsghk7664/VTQ)** | Quantization Format | Clean-room **VTQ 1.0** Tensor-Core lattice spec (`FORMAT.md`), header-only C++17/CUDA `sm_70` codec & multi-GPU GGUF v3 converter (`Apache-2.0`) |
 | **[fitq-Volta](https://github.com/wjsghk7664/fitq-Volta)** | Quantization Encoder | Volta (`sm_70`) fork of [`Morrowmake/fitq`](https://github.com/Morrowmake/fitq) — bit-exact `FITQ 1.0` with FP16 `HMMA` Tensor Core acceleration (`8.9×` SYRK · `4.5×` forward) |
-| **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | Model Utility | Zero-dependency pure-Python `FITQ 1.0` Engram / Lookup-Table assembler &amp; cryptographic verifier at SSD/NVMe speed (no GPU required) |
-| **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU Hardware Suite | Zero-dependency inline-PTX diagnostics, Zero-SBE HBM2 yield cliff prober, zero-flash Soft-vBIOS/HBM2/NAFLL unlock &amp; thermal/ECC guard for Tesla V100 (`GV100`) |
+| **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | Model Utility | Zero-dependency pure-Python `FITQ 1.0` Engram / Lookup-Table assembler & cryptographic verifier at SSD/NVMe speed (no GPU required) |
+| **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU Hardware Suite | Zero-dep inline-PTX diagnostics, Zero-SBE HBM2 cliff prober, zero-flash Soft-vBIOS/HBM2/NAFLL unlock & thermal/ECC guard for V100 (`GV100`) |
 
 ---
 
 ### Pre-Quantized Models
 
-Ready-to-run **`VTQ 1.0`**, **`FITQ 1.0`**, **`FITQ-128`**, **`NVFP4+VTQ`** bundles, and **`DFlash` / `DFlash-2` / `DMTP`** speculative drafters are hosted on HuggingFace:  
+Ready-to-run **`VTQ 1.0`**, **`FITQ 1.0`**, **`FITQ-128`**, **`NVFP4+VTQ`** bundles, and **`DFlash` / `DFlash-2` / `DMTP`** speculative drafters are hosted on HuggingFace:
+
 &rarr; **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
 
 ---
