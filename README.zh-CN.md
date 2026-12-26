@@ -72,6 +72,7 @@
 | **[fitq-Volta](https://github.com/wjsghk7664/fitq-Volta)** | 量化编码器 | [`Morrowmake/fitq`](https://github.com/Morrowmake/fitq) 的 Volta（`sm_70`）派生版——基于 FP16 `HMMA` Tensor Core 加速（`8.9×` SYRK · `4.5×` forward）实现比特级精确的 `FITQ 1.0` |
 | **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | 模型实用工具 | 零依赖纯 Python 实现的 `FITQ 1.0` Engram / 查表（Lookup-Table）组装器与密码学校验器，以 SSD/NVMe 全速运行（无需 GPU） |
 | **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU 硬件套件 | 面向 V100（`GV100`）的零依赖内联 PTX 诊断、Zero-SBE HBM2 临界点探测器、免刷写 Soft-vBIOS/HBM2/NAFLL 解锁以及温控/ECC 保护套件 |
+| **[gpu-gate-lite](https://github.com/wjsghk7664/gpu-gate-lite)** | 云端 GPU 体检 | 1 秒免安装 Linux `nvidia-smi` 检测脚本，排查租用云端 GPU 的限电、残留显存、降频与 PCIe 降级（`MIT`） |
 
 ---
 
