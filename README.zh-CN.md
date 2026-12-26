@@ -11,8 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20v1.0.0-FC5401?style=flat-square" alt="CUDAXceed v1.0.0 统一枢纽" /></a>
-  <a href="https://wjsghk7664.github.io/CUDAXceed/"><img src="https://img.shields.io/badge/Hub%20%26%20Simulator-Interactive%20Setup-10B981?style=flat-square" alt="交互式配置中心" /></a>
+  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20v1.0.1-FC5401?style=flat-square" alt="CUDAXceed v1.0.1 统一枢纽" /></a>
+  <a href="https://wjsghk7664.github.io/CUDAXceed/"><img src="https://img.shields.io/badge/Setup%20Hub-Interactive%20Guide-10B981?style=flat-square" alt="交互式配置中心" /></a>
+  <a href="https://karwin7664-xceed-simulator.static.hf.space"><img src="https://img.shields.io/badge/XceedSimulator-v2.1.0%20(61%20GPUs)-8B5CF6?style=flat-square" alt="XceedSimulator v2.1.0" /></a>
   <a href="https://huggingface.co/karwin7664"><img src="https://img.shields.io/badge/HuggingFace-karwin7664%20(140%2B)-F59E0B?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="HuggingFace karwin7664" /></a>
   <a href="https://x.com/CudaXceed"><img src="https://img.shields.io/badge/X-@CudaXceed-0F172A?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X @CudaXceed" /></a>
   <a href="https://github.com/sponsors/wjsghk7664"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-DB2777?style=flat-square&amp;logo=githubsponsors&amp;logoColor=white" alt="GitHub Sponsors" /></a>
@@ -20,13 +21,13 @@
 
 <br />
 
-独立系统工程师（`wjsghk7664`），以 **[CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)** 为全架构权威 **C++20 / CUDA** 上游枢纽构建 **Xceed** 生态。
+独立系统工程师（`wjsghk7664`），以 **[CUDAXceed v1.0.1](https://github.com/wjsghk7664/CUDAXceed)** 为全架构权威 **C++20 / CUDA** 上游枢纽构建 **Xceed** 生态。
 
 原生专精覆盖全部 **5 代 NVIDIA 架构**——**Volta (`sm_70`)**、**Turing (`sm_75`)**、**Ampere (`sm_80`/`sm_86`)**、**Ada Lovelace (`sm_89`)** 与 **Blackwell (`sm_100a`/`sm_120a`/`sm_121a`)**，并提供 **Pascal (`sm_61`)** 可移植兼容层，配套 Tensor Core 原生量化编解码器（`VTQ 1.0`、`TuringQ TQ4`、`FITQ 1.0/128`、`NVFP4/MXFP4/MXFP8`）及芯片级 GPU 硬件工具链。
 
 ---
 
-### 统一上游枢纽 — [CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)
+### 统一上游枢纽 — [CUDAXceed v1.0.1](https://github.com/wjsghk7664/CUDAXceed)
 
 > **如需使用全架构统一推理引擎（`vx` 套件），请从这里开始。**
 >
@@ -34,21 +35,21 @@
 
 | 维度 | 核心亮点 |
 | :--- | :--- |
-| **权威 `vx` 套件** | 单一二进制套件（`vx`、`vx-serve`、`vx-prefill`、`vx-spec`、`vx-tier`），原生支持 OpenAI / Anthropic / Responses / Ollama 服务接口及原子级 Router Mode 热切换。 |
+| **权威 `vx` 套件** | 单一全架构 7-SM 便携式 Linux CUDA 12.9 发行包（`< 500 MiB`，多入口 `vx` + `vx-serve`/`vx-prefill`/`vx-spec`/`vx-tier` 符号链接）与 Windows 四分包 zip；原生支持 OpenAI / Anthropic / Responses / Ollama 服务接口及原子级 Router Mode 热切换。 |
 | **MoE / 混合架构覆盖** | `Hy4.1-flash (220B)`、`NemoChonk-Flash-422B` 与 `Nano-95B`、`DeepSeek-V4.1-Flash`、`Qwen4-35B`、`Qwen3.8-Flash-Next 125.7B`、`Gemma 4 26B-A4B`。 |
 | **通用 Dense / VLM** | `Muse-Glimmer-1.5-30B`、`Gemma 2/3/4 12B/31B`、`Llama 3/3.3 70B`、`Qwen 2.5/3 32B`、`Phi-3/4`、`EXAONE`、`Mistral`、`Command-R`。 |
 | **2-Tier 与异构多卡** | 5 大原生架构包（`volta`+`turing`+`ampere`+`ada`+`blackwell`+`portable`）按卡独立路由（`RankRoute`），支持 `RTX 5090 + 3090`、`A100 + V100` 跨代混插而不降级高算力卡。 |
 | **10 分支 SSOT 生态** | 通过 `CX_ARCH_PACKS × CX_MODEL_SCOPE` 确定性导出 **10 个专用派生仓库（`5 MoE + 5 Dense`）**，并可零冲突合流回上游。 |
 
-- **交互式配置中心与快速模拟器**：[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/) · **完整物理精度模拟器**：[XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space) · **社区讨论**：[Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)
+- **交互式配置中心**：[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/) · **物理模拟器（`v2.1.0`，61 款 GPU，四语界面）**：[XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space) · **社区讨论**：[Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)
 
 ---
 
-### 架构专用引擎（`v1.0.0` · 10 大分支 + 视频扩散）
+### 架构专用引擎（`v1.0.1` · 10 大分支 + 视频扩散）
 
 需要精简的单代架构二进制程序或独立视频扩散引擎？下方全部 10 款 LLM/VLM 引擎均由 **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** 直接同步导出：
 
-| 引擎 | 目标架构 &amp; GPU | 负载类型 | 格式 &amp; 加速技术 | 实测验证亮点（`v1.0.0`） |
+| 引擎 | 目标架构 &amp; GPU | 负载类型 | 格式 &amp; 加速技术 | 实机硬件亮点 |
 | :--- | :--- | :--- | :--- | :--- |
 | **[BlackwellXceed](https://github.com/wjsghk7664/BlackwellXceed)** | **Blackwell** `sm_100a` / `sm_120a` / `sm_121a`<br/><sub>RTX 5060 Ti · 5070 · 5080 · 5090 · DGX Spark</sub> | MoE · Dense · VLM | `NVFP4` · `MXFP4` · `MXFP8` · `FITQ` · `DFlash2` / `MTP` | `1× 5090` Qwen4-35B **`866.7`**（`C=16` **`3,984.3`**，32K PF **`25,670`**）· `2× 5090` `422B MXFP4`（`swap=0`） |
 | **[BlackwellXceed-Dense](https://github.com/wjsghk7664/BlackwellXceed-Dense)** (`bxd`) | **Blackwell** `sm_120a` / `sm_121a`<br/><sub>RTX 50 系列 · DGX Spark ARM64 UMA</sub> | 精简 Dense · Vision | `NVFP4` · `MXFP4/8` · `VTQ` · `DFlash` / `DFlash-2` | `1× 5090` Muse-30B **`1,034.5`** · Gemma-4-31B **`870.3`**（`C=16` **`4,133.6`**）· `12–16 GB` `0%` 溢出 |
@@ -79,7 +80,7 @@
 ### 预量化模型、模拟器与社区
 
 - **140+ 预量化模型与 4 大 GPU 合集**（`VTQ 1.0`、`FITQ 1.0/128`、`NVFP4/MXFP4`、`DFlash-2`/`DMTP`）：**[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
-- **交互式 GPU 配置与快速模拟器中心**：**[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **完整物理精度模拟器**：**[XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space)**
+- **交互式配置中心**：**[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **XceedSimulator `v2.1.0`**（`61` 款 GPU，四语界面）：**[在线应用](https://karwin7664-xceed-simulator.static.hf.space)** · **[GitHub](https://github.com/wjsghk7664/XceedSimulator)**
 - **实测分享与讨论**：**[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **X 动态**：**[@CudaXceed](https://x.com/CudaXceed)** · **赞助多卡硬件测试**：**[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
 
 ---

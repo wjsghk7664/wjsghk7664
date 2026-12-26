@@ -11,8 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20v1.0.0-FC5401?style=flat-square" alt="CUDAXceed v1.0.0 統合ハブ" /></a>
-  <a href="https://wjsghk7664.github.io/CUDAXceed/"><img src="https://img.shields.io/badge/Hub%20%26%20Simulator-Interactive%20Setup-10B981?style=flat-square" alt="セットアップハブ" /></a>
+  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20v1.0.1-FC5401?style=flat-square" alt="CUDAXceed v1.0.1 統合ハブ" /></a>
+  <a href="https://wjsghk7664.github.io/CUDAXceed/"><img src="https://img.shields.io/badge/Setup%20Hub-Interactive%20Guide-10B981?style=flat-square" alt="インタラクティブセットアップハブ" /></a>
+  <a href="https://karwin7664-xceed-simulator.static.hf.space"><img src="https://img.shields.io/badge/XceedSimulator-v2.1.0%20(61%20GPUs)-8B5CF6?style=flat-square" alt="XceedSimulator v2.1.0" /></a>
   <a href="https://huggingface.co/karwin7664"><img src="https://img.shields.io/badge/HuggingFace-karwin7664%20(140%2B)-F59E0B?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="HuggingFace karwin7664" /></a>
   <a href="https://x.com/CudaXceed"><img src="https://img.shields.io/badge/X-@CudaXceed-0F172A?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X @CudaXceed" /></a>
   <a href="https://github.com/sponsors/wjsghk7664"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-DB2777?style=flat-square&amp;logo=githubsponsors&amp;logoColor=white" alt="GitHub Sponsors" /></a>
@@ -20,13 +21,13 @@
 
 <br />
 
-全アーキテクチャ統合の標準 **C++20 / CUDA** アップストリームハブ **[CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)** を中核に、**Xceed** エコシステムを開発している独立系システムエンジニア (`wjsghk7664`) です。
+全アーキテクチャ統合の標準 **C++20 / CUDA** アップストリームハブ **[CUDAXceed v1.0.1](https://github.com/wjsghk7664/CUDAXceed)** を中核に、**Xceed** エコシステムを開発している独立系システムエンジニア (`wjsghk7664`) です。
 
 **5 つのネイティブ NVIDIA アーキテクチャ** — **Volta (`sm_70`)**・**Turing (`sm_75`)**・**Ampere (`sm_80`/`sm_86`)**・**Ada Lovelace (`sm_89`)**・**Blackwell (`sm_100a`/`sm_120a`/`sm_121a`)** ＋ **Pascal (`sm_61`)** 互換に加え、Tensor Core ネイティブの量子化コーデック（`VTQ 1.0`・`TuringQ TQ4`・`FITQ 1.0/128`・`NVFP4/MXFP4/MXFP8`）とシリコンレベルの GPU ツール群を提供しています。
 
 ---
 
-### 統合アップストリームハブ — [CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)
+### 統合アップストリームハブ — [CUDAXceed v1.0.1](https://github.com/wjsghk7664/CUDAXceed)
 
 > **全アーキテクチャ統合エンジン (`vx` スイート) はここから始めてください。**
 >
@@ -34,21 +35,21 @@
 
 | 項目 | 主な特徴 |
 | :--- | :--- |
-| **標準 `vx` スイート** | 単一バイナリ群 (`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`)。OpenAI / Anthropic / Responses / Ollama 互換 API とアトミック Router Mode ホットスワップに対応。 |
+| **標準 `vx` スイート** | 7 アーキテクチャ単一オールインワン Linux CUDA 12.9 tarball（`< 500 MiB`、マルチコール `vx` + `vx-serve`/`vx-prefill`/`vx-spec`/`vx-tier` シンボリックリンク）&amp; Windows 4 パック zip；OpenAI / Anthropic / Responses / Ollama 互換 API とアトミック Router Mode ホットスワップに対応。 |
 | **MoE / ハイブリッド対応** | `Hy4.1-flash (220B)`, `NemoChonk-Flash-422B` &amp; `Nano-95B`, `DeepSeek-V4.1-Flash`, `Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Gemma 4 26B-A4B`。 |
 | **汎用 Dense / VLM** | `Muse-Glimmer-1.5-30B`, `Gemma 2/3/4 12B/31B`, `Llama 3/3.3 70B`, `Qwen 2.5/3 32B`, `Phi-3/4`, `EXAONE`, `Mistral`, `Command-R`。 |
 | **2-Tier &amp; 混在マルチGPU** | 5 種のネイティブパック (`volta`+`turing`+`ampere`+`ada`+`blackwell`+`portable`) を GPU 単位で自動ルーティング (`RankRoute`)。`RTX 5090 + 3090` や `A100 + V100` の混在リグでも高速側をダウングレードせず実行。 |
 | **10 フォーク SSOT 構成** | `CX_ARCH_PACKS × CX_MODEL_SCOPE` により **10 個の特化リポジトリ (`5 MoE + 5 Dense`)** を決定論的に生成し、コンフリクトなしでアップストリームへ統合。 |
 
-- **セットアップハブ＆簡易シミュレーター**: [wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/) · **高精度シミュレーター**: [XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space) · **コミュニティ**: [Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)
+- **インタラクティブセットアップハブ**: [wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/) · **物理シミュレーター（`v2.1.0`、61 種 GPU、4 言語 UI）**: [XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space) · **コミュニティ**: [Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)
 
 ---
 
-### アーキテクチャ特化型エンジン (`v1.0.0` · 10 フォーク + 動画拡散)
+### アーキテクチャ特化型エンジン (`v1.0.1` · 10 フォーク + 動画拡散)
 
 特定世代向けの軽量な専用バイナリや独立した動画拡散エンジンが必要な場合は、以下のリポジトリを選択できます。全 10 個の LLM/VLM リポジトリは **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** から直接同期されています：
 
-| エンジン | 対象アーキテクチャ &amp; GPU | ワークロード | フォーマット &amp; 高速化技術 | 実測ハイライト (`v1.0.0`) |
+| エンジン | 対象アーキテクチャ &amp; GPU | ワークロード | フォーマット &amp; 高速化技術 | 実機シリコンハイライト |
 | :--- | :--- | :--- | :--- | :--- |
 | **[BlackwellXceed](https://github.com/wjsghk7664/BlackwellXceed)** | **Blackwell** `sm_100a` / `sm_120a` / `sm_121a`<br/><sub>RTX 5060 Ti · 5070 · 5080 · 5090 · DGX Spark</sub> | MoE · Dense · VLM | `NVFP4` · `MXFP4` · `MXFP8` · `FITQ` · `DFlash2` / `MTP` | `1× 5090` Qwen4-35B **`866.7`** (`C=16` **`3,984.3`**, 32K PF **`25,670`**) · `2× 5090` `422B MXFP4` (`swap=0`) |
 | **[BlackwellXceed-Dense](https://github.com/wjsghk7664/BlackwellXceed-Dense)** (`bxd`) | **Blackwell** `sm_120a` / `sm_121a`<br/><sub>RTX 50 シリーズ · DGX Spark ARM64 UMA</sub> | 軽量 Dense · Vision | `NVFP4` · `MXFP4/8` · `VTQ` · `DFlash` / `DFlash-2` | `1× 5090` Muse-30B **`1,034.5`** · Gemma-4-31B **`870.3`** (`C=16` **`4,133.6`**) · `12–16 GB` `0%` スピル |
@@ -79,7 +80,7 @@
 ### 事前量子化モデル・シミュレーター・コミュニティ
 
 - **140+ 事前量子化チェックポイント＆4大 GPU コレクション** (`VTQ 1.0`, `FITQ 1.0/128`, `NVFP4/MXFP4`, `DFlash-2`/`DMTP`): **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
-- **GPU セットアップ＆簡易シミュレーターハブ**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **高精度物理シミュレーター**: **[XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space)**
+- **インタラクティブセットアップハブ**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **XceedSimulator `v2.1.0`**（`61` 種 GPU、4 言語 UI）: **[Web アプリ](https://karwin7664-xceed-simulator.static.hf.space)** · **[GitHub](https://github.com/wjsghk7664/XceedSimulator)**
 - **ベンチマーク共有＆議論**: **[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **X**: **[@CudaXceed](https://x.com/CudaXceed)** · **マルチGPU検証支援**: **[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
 
 ---

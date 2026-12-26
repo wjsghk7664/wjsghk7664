@@ -11,8 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20v1.0.0-FC5401?style=flat-square" alt="CUDAXceed v1.0.0 Unified Hub" /></a>
-  <a href="https://wjsghk7664.github.io/CUDAXceed/"><img src="https://img.shields.io/badge/Hub%20%26%20Simulator-Interactive%20Setup-10B981?style=flat-square" alt="Interactive Setup Hub" /></a>
+  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20v1.0.1-FC5401?style=flat-square" alt="CUDAXceed v1.0.1 Unified Hub" /></a>
+  <a href="https://wjsghk7664.github.io/CUDAXceed/"><img src="https://img.shields.io/badge/Setup%20Hub-Interactive%20Guide-10B981?style=flat-square" alt="Interactive Setup Hub" /></a>
+  <a href="https://karwin7664-xceed-simulator.static.hf.space"><img src="https://img.shields.io/badge/XceedSimulator-v2.1.0%20(61%20GPUs)-8B5CF6?style=flat-square" alt="XceedSimulator v2.1.0" /></a>
   <a href="https://huggingface.co/karwin7664"><img src="https://img.shields.io/badge/HuggingFace-karwin7664%20(140%2B)-F59E0B?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="HuggingFace karwin7664" /></a>
   <a href="https://x.com/CudaXceed"><img src="https://img.shields.io/badge/X-@CudaXceed-0F172A?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X @CudaXceed" /></a>
   <a href="https://github.com/sponsors/wjsghk7664"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-DB2777?style=flat-square&amp;logo=githubsponsors&amp;logoColor=white" alt="GitHub Sponsors" /></a>
@@ -20,13 +21,13 @@
 
 <br />
 
-Independent systems engineer (`wjsghk7664`) building the **Xceed** ecosystem — anchored by **[CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)** as the canonical all-architecture **C++20 / CUDA** upstream hub.
+Independent systems engineer (`wjsghk7664`) building the **Xceed** ecosystem — anchored by **[CUDAXceed v1.0.1](https://github.com/wjsghk7664/CUDAXceed)** as the canonical all-architecture **C++20 / CUDA** upstream hub.
 
 Natively specialized across all **5 NVIDIA architectures** — **Volta (`sm_70`)**, **Turing (`sm_75`)**, **Ampere (`sm_80`/`sm_86`)**, **Ada Lovelace (`sm_89`)**, and **Blackwell (`sm_100a`/`sm_120a`/`sm_121a`)** plus **Pascal (`sm_61`)** portable compatibility — with hardware-matched Tensor-Core quantization codecs (`VTQ 1.0`, `TuringQ TQ4`, `FITQ 1.0/128`, `NVFP4/MXFP4/MXFP8`) and silicon-level GPU tooling.
 
 ---
 
-### Unified Upstream Hub — [CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)
+### Unified Upstream Hub — [CUDAXceed v1.0.1](https://github.com/wjsghk7664/CUDAXceed)
 
 > **Start here for the unified all-architecture engine (`vx` suite).**
 >
@@ -34,21 +35,21 @@ Natively specialized across all **5 NVIDIA architectures** — **Volta (`sm_70`)
 
 | Dimension | Highlights |
 | :--- | :--- |
-| **Canonical `vx` Suite** | Single binary suite (`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`) with OpenAI / Anthropic / Responses / Ollama serving &amp; atomic Router Mode hot-swap. |
+| **Canonical `vx` Suite** | Single all-in-one 7-arch portable Linux CUDA 12.9 tarball (`< 500 MiB`, multicall `vx` + symlinks for `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`) &amp; Windows 4-pack zips; OpenAI / Anthropic / Responses / Ollama serving &amp; atomic Router Mode hot-swap. |
 | **MoE / Hybrid Scope** | `Hy4.1-flash (220B)`, `NemoChonk-Flash-422B` &amp; `Nano-95B`, `DeepSeek-V4.1-Flash`, `Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Gemma 4 26B-A4B`. |
 | **Universal Dense / VLM** | `Muse-Glimmer-1.5-30B`, `Gemma 2/3/4 12B/31B`, `Llama 3/3.3 70B`, `Qwen 2.5/3 32B`, `Phi-3/4`, `EXAONE`, `Mistral`, `Command-R`. |
 | **2-Tier &amp; Mixed-GPU** | All 5 native arch packs (`volta`+`turing`+`ampere`+`ada`+`blackwell`+`portable`) dispatch per GPU (`RankRoute`) — supports heterogeneous mixed-GPU rigs (`RTX 5090 + 3090`, `A100 + V100`) without downgrading faster cards. |
 | **10-Fork SSOT Ecosystem** | Deterministically exports **10 specialized repos** (`5 MoE + 5 Dense`) via `CX_ARCH_PACKS × CX_MODEL_SCOPE` with zero-conflict upstream merge-back. |
 
-- **Interactive Setup Hub &amp; Quick Fit**: [wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/) · **Full Precision Simulator**: [XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space) · **Community**: [Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)
+- **Interactive Setup Hub**: [wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/) · **Physics Simulator (`v2.1.0`, 61 GPUs, 4-Lang UI)**: [XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space) · **Community**: [Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)
 
 ---
 
-### Specialized Architecture Engines (`v1.0.0` · 10 Forks + Video Diffusion)
+### Specialized Architecture Engines (`v1.0.1` · 10 Forks + Video Diffusion)
 
 Prefer a lean, single-generation binary or independent video diffusion engine? All 10 LLM/VLM repos sync directly from **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)**:
 
-| Engine | Target Architecture &amp; GPUs | Workload | Formats &amp; Acceleration | Verified Highlights (`v1.0.0`) |
+| Engine | Target Architecture &amp; GPUs | Workload | Formats &amp; Acceleration | Verified Silicon Highlights |
 | :--- | :--- | :--- | :--- | :--- |
 | **[BlackwellXceed](https://github.com/wjsghk7664/BlackwellXceed)** | **Blackwell** `sm_100a` / `sm_120a` / `sm_121a`<br/><sub>RTX 5060 Ti · 5070 · 5080 · 5090 · DGX Spark</sub> | MoE · Dense · VLM | `NVFP4` · `MXFP4` · `MXFP8` · `FITQ` · `DFlash2` / `MTP` | `1× 5090` Qwen4-35B **`866.7`** (`C=16` **`3,984.3`**, 32K PF **`25,670`**) · `2× 5090` `422B MXFP4` (`swap=0`) |
 | **[BlackwellXceed-Dense](https://github.com/wjsghk7664/BlackwellXceed-Dense)** (`bxd`) | **Blackwell** `sm_120a` / `sm_121a`<br/><sub>RTX 50-Series · DGX Spark ARM64 UMA</sub> | Lean Dense · Vision | `NVFP4` · `MXFP4/8` · `VTQ` · `DFlash` / `DFlash-2` | `1× 5090` Muse-30B **`1,034.5`** · Gemma-4-31B **`870.3`** (`C=16` **`4,133.6`**) · `12–16 GB` `0%` spill |
@@ -79,7 +80,7 @@ Prefer a lean, single-generation binary or independent video diffusion engine? A
 ### Pre-Quantized Models, Simulators &amp; Community
 
 - **140+ Pre-Quantized Checkpoints &amp; 4 GPU Collections** (`VTQ 1.0`, `FITQ 1.0/128`, `NVFP4/MXFP4`, `DFlash-2`/`DMTP`): **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
-- **Interactive GPU Setup &amp; Quick Fit Hub**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **Full Precision Physics Simulator**: **[XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space)**
+- **Interactive Setup Hub**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **XceedSimulator `v2.1.0`** (`61` GPUs, 4-Language UI): **[Web App](https://karwin7664-xceed-simulator.static.hf.space)** · **[GitHub](https://github.com/wjsghk7664/XceedSimulator)**
 - **Benchmarks &amp; Discussions**: **[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **Updates on X**: **[@CudaXceed](https://x.com/CudaXceed)** · **Support Multi-GPU Testing**: **[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
 
 ---
