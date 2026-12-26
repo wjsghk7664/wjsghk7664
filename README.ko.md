@@ -72,6 +72,7 @@ NVIDIA **5개 네이티브 아키텍처** — **Volta (`sm_70`)**, **Turing (`sm
 | **[fitq-Volta](https://github.com/wjsghk7664/fitq-Volta)** | 양자화 인코더 | [`Morrowmake/fitq`](https://github.com/Morrowmake/fitq)의 Volta(`sm_70`) 포크 — FP16 `HMMA` Tensor Core 가속(`8.9×` SYRK · `4.5×` forward)으로 비트 일치 `FITQ 1.0` 생성 |
 | **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | 모델 유틸리티 | 외부 의존성 없는 순수 Python 기반 `FITQ 1.0` Engram 룩업 테이블 조립기 및 무결성 검증기 (GPU 불필요, SSD/NVMe 속도) |
 | **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU 하드웨어 툴킷 | Tesla V100(`GV100`)용 무의존성 인라인 PTX 진단, Zero-SBE HBM2 수율 프로버, 제로 플래시 Soft-vBIOS/HBM2/NAFLL 언락 및 온도/ECC 가드 |
+| **[gpu-gate-lite](https://github.com/wjsghk7664/gpu-gate-lite)** | 클라우드 GPU 점검 | 대여 Linux GPU의 전력 제한·유휴 VRAM·스로틀·PCIe 레인을 1초 만에 확인하는 무설치 `nvidia-smi` 스크립트 (`MIT`) |
 
 ---
 
