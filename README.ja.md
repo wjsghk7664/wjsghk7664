@@ -72,6 +72,7 @@
 | **[fitq-Volta](https://github.com/wjsghk7664/fitq-Volta)** | 量子化エンコーダ | [`Morrowmake/fitq`](https://github.com/Morrowmake/fitq) の Volta (`sm_70`) 向けフォーク — FP16 `HMMA` Tensor Core 高速化 (`8.9×` SYRK · `4.5×` forward) によるビット完全一致 `FITQ 1.0` 生成 |
 | **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | モデルユーティリティ | 依存関係ゼロの純粋 Python 製 `FITQ 1.0` Engram / ルックアップテーブルアセンブラ＆暗号学的検証ツール（SSD/NVMe 速度で動作、GPU 不要） |
 | **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU ハードウェアスイート | V100 (`GV100`) 向けの依存ゼロ・インライン PTX 診断、Zero-SBE HBM2 クリフプローバ、ゼロフラッシュ Soft-vBIOS/HBM2/NAFLL アンロック＆温度/ECC 保護機能 |
+| **[gpu-gate-lite](https://github.com/wjsghk7664/gpu-gate-lite)** | クラウド GPU 診断 | レンタル Linux GPU の電力制限・残留 VRAM・スロットル・PCIe レーンを 1 秒で確認するインストール不要の `nvidia-smi` スクリプト (`MIT`) |
 
 ---
 
