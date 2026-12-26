@@ -72,6 +72,7 @@ Prefer a lean, single-generation binary or independent video diffusion engine? A
 | **[fitq-Volta](https://github.com/wjsghk7664/fitq-Volta)** | Quantization Encoder | Volta (`sm_70`) fork of [`Morrowmake/fitq`](https://github.com/Morrowmake/fitq) — bit-exact `FITQ 1.0` with FP16 `HMMA` Tensor Core acceleration (`8.9×` SYRK · `4.5×` forward) |
 | **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | Model Utility | Zero-dependency pure-Python `FITQ 1.0` Engram / Lookup-Table assembler &amp; cryptographic verifier at SSD/NVMe speed (no GPU required) |
 | **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU Hardware Suite | Zero-dep inline-PTX diagnostics, Zero-SBE HBM2 cliff prober, zero-flash Soft-vBIOS/HBM2/NAFLL unlock &amp; thermal/ECC guard for V100 (`GV100`) |
+| **[gpu-gate-lite](https://github.com/wjsghk7664/gpu-gate-lite)** | Cloud GPU Check | 1-second zero-install Linux `nvidia-smi` sanity check for rented cloud GPUs (TDP caps, idle VRAM, throttle flags, PCIe lanes; `MIT`) |
 
 ---
 
