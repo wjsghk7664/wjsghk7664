@@ -11,49 +11,55 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20(sm__61..sm__121a)-FC5401?style=flat-square" alt="CUDAXceed 統合ハブ" /></a>
-  <a href="https://huggingface.co/karwin7664"><img src="https://img.shields.io/badge/HuggingFace-karwin7664-F59E0B?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="HuggingFace karwin7664" /></a>
-  <img src="https://img.shields.io/badge/Stack-C%2B%2B20%20%C2%B7%20CUDA%20%C2%B7%20PTX-050C33?style=flat-square" alt="Stack C++20 CUDA PTX" />
-  <img src="https://img.shields.io/badge/Workloads-MoE%20%C2%B7%20Dense%2FVLM%20%C2%B7%20Video-0D9488?style=flat-square" alt="Workloads MoE Dense VLM Video" />
+  <a href="https://github.com/wjsghk7664/CUDAXceed"><img src="https://img.shields.io/badge/Core%20Hub-CUDAXceed%20v1.0.0-FC5401?style=flat-square" alt="CUDAXceed v1.0.0 統合ハブ" /></a>
+  <a href="https://wjsghk7664.github.io/CUDAXceed/"><img src="https://img.shields.io/badge/Hub%20%26%20Simulator-Interactive%20Setup-10B981?style=flat-square" alt="セットアップハブ" /></a>
+  <a href="https://huggingface.co/karwin7664"><img src="https://img.shields.io/badge/HuggingFace-karwin7664%20(140%2B)-F59E0B?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="HuggingFace karwin7664" /></a>
+  <a href="https://x.com/CudaXceed"><img src="https://img.shields.io/badge/X-@CudaXceed-0F172A?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X @CudaXceed" /></a>
+  <a href="https://github.com/sponsors/wjsghk7664"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-DB2777?style=flat-square&amp;logo=githubsponsors&amp;logoColor=white" alt="GitHub Sponsors" /></a>
 </p>
 
 <br />
 
-全アーキテクチャ統合の標準 **C++20 / CUDA** アップストリームハブである **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** を中核に、**Xceed** エコシステムを開発している独立系システムエンジニア (`wjsghk7664`) です。
+全アーキテクチャ統合の標準 **C++20 / CUDA** アップストリームハブ **[CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)** を中核に、**Xceed** エコシステムを開発している独立系システムエンジニア (`wjsghk7664`) です。
 
-**Volta (`sm_70`)**、**Ampere (`sm_80`/`sm_86`)**、**Blackwell (`sm_120a`/`sm_121a`)** の各アーキテクチャに特化したエンジンに加え、Tensor Core ネイティブの量子化コーデックやシリコンレベルの GPU ツール群を提供しています。
+**5 つのネイティブ NVIDIA アーキテクチャ** — **Volta (`sm_70`)**・**Turing (`sm_75`)**・**Ampere (`sm_80`/`sm_86`)**・**Ada Lovelace (`sm_89`)**・**Blackwell (`sm_100a`/`sm_120a`/`sm_121a`)** ＋ **Pascal (`sm_61`)** 互換に加え、Tensor Core ネイティブの量子化コーデック（`VTQ 1.0`・`TuringQ TQ4`・`FITQ 1.0/128`・`NVFP4/MXFP4/MXFP8`）とシリコンレベルの GPU ツール群を提供しています。
 
 ---
 
-### 統合アップストリームハブ — [CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)
+### 統合アップストリームハブ — [CUDAXceed v1.0.0](https://github.com/wjsghk7664/CUDAXceed)
 
 > **全アーキテクチャ統合エンジン (`vx` スイート) はここから始めてください。**
 >
-> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** は、**NVIDIA Pascal (`sm_61`) から Blackwell (`sm_121a`)** までを対象に、**MoE/ハイブリッドおよび汎用 Dense/VLM** モデルを単一のアップストリーム C++20/CUDA コードベースへ統合しています。
+> **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** は、**5 つのネイティブ NVIDIA アーキテクチャ (`sm_70..sm_121a`) ＋ Pascal (`sm_61`)** 上で **フロンティア MoE/ハイブリッドおよび汎用 Dense/VLM** モデルを動かす MIT ライセンスの単一ソース (SSOT) C++20/CUDA コードベースです。
 
 | 項目 | 主な特徴 |
 | :--- | :--- |
-| **標準 `vx` スイート** | モデル自動ルーティング機能を備えた単一バイナリ群 (`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`)。 |
-| **MoE / ハイブリッド対応** | `Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Mistral 5 95B`, `Gemma 4 26B-A4B`, `DeepSeek-V4.1`。 |
-| **汎用 Dense / VLM** | `Muse-Glimmer-30B`, `Gemma 2/3/4`, `Llama 3/3.3`, `Qwen 2.5/3`, `Phi-3/4`, `EXAONE`。 |
-| **2-Tier 常時実行保証** | ファットバイナリ (`volta`+`ampere`+`blackwell`+`portable`) が SM に応じて自動ディスパッチ：**`⭐ Native Specialized`** PTX/SASS または **`✅ Portable Compat`** (`vx arch-matrix`)。 |
-| **ハブ＆スポーク派生構成** | `CX_ARCH_PACKS × CX_MODEL_SCOPE` により **6 種類のフォークプロファイル** (`-DCX_FORK_PROFILE=voltaxceed\|amperexceed\|blackwellxceed\|*-dense`) をビルド可能。 |
+| **標準 `vx` スイート** | 単一バイナリ群 (`vx`, `vx-serve`, `vx-prefill`, `vx-spec`, `vx-tier`)。OpenAI / Anthropic / Responses / Ollama 互換 API とアトミック Router Mode ホットスワップに対応。 |
+| **MoE / ハイブリッド対応** | `Hy4.1-flash (220B)`, `NemoChonk-Flash-422B` &amp; `Nano-95B`, `DeepSeek-V4.1-Flash`, `Qwen4-35B`, `Qwen3.8-Flash-Next 125.7B`, `Gemma 4 26B-A4B`。 |
+| **汎用 Dense / VLM** | `Muse-Glimmer-1.5-30B`, `Gemma 2/3/4 12B/31B`, `Llama 3/3.3 70B`, `Qwen 2.5/3 32B`, `Phi-3/4`, `EXAONE`, `Mistral`, `Command-R`。 |
+| **2-Tier &amp; 混在マルチGPU** | 5 種のネイティブパック (`volta`+`turing`+`ampere`+`ada`+`blackwell`+`portable`) を GPU 単位で自動ルーティング (`RankRoute`)。`RTX 5090 + 3090` や `A100 + V100` の混在リグでも高速側をダウングレードせず実行。 |
+| **10 フォーク SSOT 構成** | `CX_ARCH_PACKS × CX_MODEL_SCOPE` により **10 個の特化リポジトリ (`5 MoE + 5 Dense`)** を決定論的に生成し、コンフリクトなしでアップストリームへ統合。 |
 
-- 各特化フォークで開発されたマイクロアーキテクチャ向けカーネル最適化は、コンフリクトなしでアップストリームの **CUDAXceed** にマージされます。
+- **セットアップハブ＆簡易シミュレーター**: [wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/) · **高精度シミュレーター**: [XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space) · **コミュニティ**: [Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)
 
 ---
 
-### アーキテクチャ特化型エンジン
+### アーキテクチャ特化型エンジン (`v1.0.0` · 10 フォーク + 動画拡散)
 
-特定世代向けの軽量な専用バイナリや独立した動画拡散エンジンが必要な場合は、以下のリポジトリを選択できます。記載されたすべての LLM/VLM エンジンは **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** と直接連携します：
+特定世代向けの軽量な専用バイナリや独立した動画拡散エンジンが必要な場合は、以下のリポジトリを選択できます。全 10 個の LLM/VLM リポジトリは **[CUDAXceed](https://github.com/wjsghk7664/CUDAXceed)** から直接同期されています：
 
-| エンジン | 対象アーキテクチャ &amp; GPU | ワークロード | フォーマット &amp; 高速化技術 | 検証済みハイライト |
+| エンジン | 対象アーキテクチャ &amp; GPU | ワークロード | フォーマット &amp; 高速化技術 | 実測ハイライト (`v1.0.0`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **[BlackwellXceed-Dense](https://github.com/wjsghk7664/BlackwellXceed-Dense)** (`bxd`) | **Blackwell** `sm_120a` / `sm_121a`<br/><sub>RTX 5060 Ti · 5070 · 5080 · 5090 · DGX Spark</sub> | Dense LLM · Vision | `NVFP4` · `MXFP4/8` · `VTQ` · `DFlash` / `DFlash-2` | **`1,034.5 tok/s`** ロスレス (5090) · `776.3 tok/s` Gemma 4 31B · 12–16 GB `0%` オフロード |
-| **[AmpereXceed-Dense](https://github.com/wjsghk7664/AmpereXceed-Dense)** (`axd`) | **Ampere** `sm_86` / `sm_80`<br/><sub>RTX 30 シリーズ · A40–A6000 · A100 · CMP 170HX</sub> | Dense LLM · Vision | `FITQ 1.0` · `FITQ-128` · `VTQ` · `FP4-KV` · `DFlash-2` | **`1,305 tok/s`** E2E / **`1,930`** dec (`C=16`, 3090) · **`527.6 tok/s`** (`C=1`) |
-| **[AmpereXceed](https://github.com/wjsghk7664/AmpereXceed)** | **Ampere** `sm_80` / `sm_86`<br/><sub>A100 40/80GB · CMP 170HX · RTX 30 シリーズ</sub> | MoE LLM · VLM | `FITQ-128` · `FITQ 1.0` · `GGUF` · `DFlash2` / `DMTP` | **`799.8 tok/s`** ロスレス (`2× A100 NVLink`) · 95B–125B MoE &amp; Gemma 4 26B |
-| **[VoltaXceed-Dense](https://github.com/wjsghk7664/VoltaXceed-Dense)** (`vxd`) | **Volta** `sm_70` (+ Ampere)<br/><sub>Tesla V100 16/32GB · Titan V</sub> | Dense LLM · 50L Vision | ネイティブ `VTQ 1.0` Quadpair · `FITQ-128` · `DFlash-2` | **`362.9 tok/s`** (`1× V100 16GB`) · **`482` 単体 / `962` バッチ** (`2× NVLink`) |
-| **[VoltaXceed](https://github.com/wjsghk7664/VoltaXceed)** | **Volta** `sm_70`<br/><sub>Tesla V100 16/32GB · Titan V</sub> | MoE LLM | ネイティブ `VTQ 1.0` `HMMA.884` · 3階層 `VRAM/RAM/SSD` | **`1,002.3 tok/s`** (V100) · 95B–120B MoE &amp; DeepSeek-V4.1 |
+| **[BlackwellXceed](https://github.com/wjsghk7664/BlackwellXceed)** | **Blackwell** `sm_100a` / `sm_120a` / `sm_121a`<br/><sub>RTX 5060 Ti · 5070 · 5080 · 5090 · DGX Spark</sub> | MoE · Dense · VLM | `NVFP4` · `MXFP4` · `MXFP8` · `FITQ` · `DFlash2` / `MTP` | `1× 5090` Qwen4-35B **`866.7`** (`C=16` **`3,984.3`**, 32K PF **`25,670`**) · `2× 5090` `422B MXFP4` (`swap=0`) |
+| **[BlackwellXceed-Dense](https://github.com/wjsghk7664/BlackwellXceed-Dense)** (`bxd`) | **Blackwell** `sm_120a` / `sm_121a`<br/><sub>RTX 50 シリーズ · DGX Spark ARM64 UMA</sub> | 軽量 Dense · Vision | `NVFP4` · `MXFP4/8` · `VTQ` · `DFlash` / `DFlash-2` | `1× 5090` Muse-30B **`1,034.5`** · Gemma-4-31B **`870.3`** (`C=16` **`4,133.6`**) · `12–16 GB` `0%` スピル |
+| **[AdaXceed](https://github.com/wjsghk7664/AdaXceed)** | **Ada Lovelace** `sm_89`<br/><sub>RTX 4060 Ti–4090 · L40S · RTX 6000 Ada</sub> | MoE · Dense · VLM | `Ada-Dual-8` (`IMMA` + `FP8 E4M3/128`) · 適応 L2 | `1× 4090` Qwen4-35B **`772.4`** (`C=16` **`3,178.7`**, 32K PF **`17,272`**) · `4060 Ti` **`322.3`** |
+| **[AdaXceed-Dense](https://github.com/wjsghk7664/AdaXceed-Dense)** (`adx`) | **Ada Lovelace** `sm_89`<br/><sub>RTX 4060 Ti–4090 · L40S</sub> | 軽量 Dense · Vision | `Ada-Dual-8` · ゼロスクラッチ `NVFP4→FP8` QMMA | `1× 4090` Gemma-4-12B **`916.4`** (`C=16` **`3,087.2`**) · Muse-30B **`744.7`** (`C=16` **`2,591.1`**) |
+| **[AmpereXceed](https://github.com/wjsghk7664/AmpereXceed)** | **Ampere** `sm_80` / `sm_86`<br/><sub>A100 40/80GB · CMP 170HX · RTX 30 シリーズ</sub> | MoE · Dense · VLM | `FITQ 1.0/128` · `Lamport` NVLink · `DFlash2` / `DSpark` / `DFly2.1` | `2× A100` `422B` **`254.3`** (`C=16` **`1,282.0`**, `0 B` スピル) · `Hy4 220B` **`217.5`** · `Qwen4` **`799.8`** |
+| **[AmpereXceed-Dense](https://github.com/wjsghk7664/AmpereXceed-Dense)** (`axd`) | **Ampere** `sm_86` / `sm_80`<br/><sub>RTX 30 シリーズ · A40–A6000 · A100</sub> | 軽量 Dense · Vision | `FITQ 1.0/128` · `VTQ` · `FP4-KV` · 3-Way ハイブリッド | `1× 3090` Muse-30B **`527.6`** (`C=16` **`1,929.7`** dec) · `1× 3060 12GB` Win11 ハイブリッド **`125.9`** |
+| **[TuringXceed](https://github.com/wjsghk7664/TuringXceed)** | **Turing** `sm_75`<br/><sub>Quadro RTX 6000 · RTX 20 シリーズ · T4</sub> | MoE · Dense · VLM | ネイティブ **`TuringQ TQ4`** (`IMMA.8832`) · `<= 64 KiB` SMEM | `2× RTX 6000` NemoChonk-95B **`161.7`** (`MTP`, `0 B` スピル) · 4K プリフィル **`2,033 tok/s`** |
+| **[TuringXceed-Dense](https://github.com/wjsghk7664/TuringXceed-Dense)** (`txd`) | **Turing** `sm_75`<br/><sub>Quadro RTX 6000 · RTX 20 シリーズ · T4</sub> | 軽量 Dense · Vision | ネイティブ **`TuringQ TQ4`** · `VTQ` · `DFlash-2` | `1× RTX 6000` Gemma-4-12B **`358.4`** ロスレス `DFlash2` (4K プリフィル **`1,623`**) |
+| **[VoltaXceed](https://github.com/wjsghk7664/VoltaXceed)** | **Volta** `sm_70`<br/><sub>Tesla V100 16/32GB · Titan V</sub> | MoE · Dense · VLM | ネイティブ `VTQ 1.0` `HMMA.884` · 3階層 `VRAM/RAM/SSD` | `6× V100` `Hy4 220B` **`180.9`** · Qwen4-35B 定格 **`742.0`** / チューン **`1,002.3`** · `120B` **`405.1`** |
+| **[VoltaXceed-Dense](https://github.com/wjsghk7664/VoltaXceed-Dense)** (`vxd`) | **Volta** `sm_70` (+ Ampere)<br/><sub>Tesla V100 16/32GB · Titan V</sub> | 軽量 Dense · 50L Vision | ネイティブ `VTQ 1.0` Quadpair · `FITQ-128` · `DFlash-2` | `1× V100` Muse-30B **`339.9`** (`C=16` **`544.8`** pure) · `2× NVLink` **`482`** 単体 / **`962`** バッチ |
 | **[VoltaXceed-Diffusion](https://github.com/wjsghk7664/VoltaXceed-Diffusion)** (`vxd`) | **Volta** `sm_70`<br/><sub>1–4× Tesla V100 · Titan V</sub> | 動画拡散 (`Wan 2.1/2.2`) *(スタンドアロン)* | ハイブリッド `VTQ_T5` · Tensor-Core 3D-VAE · 融合 `2×` HD SR | `14B` `768×1024` 因果ストリーミング · 純粋 `C99/C11` ABI |
 
 ---
@@ -69,18 +75,18 @@
 
 ---
 
-### 事前量子化済みモデル
+### 事前量子化モデル・シミュレーター・コミュニティ
 
-すぐに実行できる **`VTQ 1.0`**、**`FITQ 1.0`**、**`FITQ-128`**、**`NVFP4+VTQ`** バンドルおよび **`DFlash` / `DFlash-2` / `DMTP`** 投機的デコーディング用ドラフタを HuggingFace にて公開しています：
-
-&rarr; **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
+- **140+ 事前量子化チェックポイント＆4大 GPU コレクション** (`VTQ 1.0`, `FITQ 1.0/128`, `NVFP4/MXFP4`, `DFlash-2`/`DMTP`): **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
+- **GPU セットアップ＆簡易シミュレーターハブ**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **高精度物理シミュレーター**: **[XceedSimulator](https://karwin7664-xceed-simulator.static.hf.space)**
+- **ベンチマーク共有＆議論**: **[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **X**: **[@CudaXceed](https://x.com/CudaXceed)** · **マルチGPU検証支援**: **[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
 
 ---
 
 ### エンジニアリング原則
 
-- **ハブ＆スポーク統合アーキテクチャ (`CUDAXceed`)** — `sm_61..sm_121a` を横断する単一の標準アップストリームエンジン、常時動作する `Portable Compat` フォールバック、コンフリクトのないフォーク合流構造。
+- **ハブ＆スポーク統合アーキテクチャ (`CUDAXceed`)** — `sm_61..sm_121a` を横断する単一の標準アップストリームエンジン、常時動作する `Portable Compat` フォールバック、コンフリクトのない 10 フォーク同期構造。
 - **ゼロランタイム・ネイティブ実行** — Python や PyTorch のランタイムオーバーヘッドを排した、独立型 C++20/CUDA/PTX バイナリおよび安定した C ABI。
-- **シリコン最適化量子化** — 各世代 GPU の Tensor Core とメモリルーフラインに直接合わせて設計された重み・KV レイアウト (`VTQ 1.0` `HMMA.884`, `FITQ 1.0`, `NVFP4`, 4-bit `FP4-KV`)。
-- **ロスレス投機的デコーディング &amp; 階層化サービング** — ビット検証済みの `DFlash`/`DFlash-2`/`DMTP`/`DSpark`、Paged Radix KV を用いた連続バッチング、3階層 `VRAM ↔ RAM ↔ SSD` オフロード。
+- **シリコン最適化量子化** — 各世代 GPU の Tensor Core とメモリルーフラインに直接合わせて設計された重み・KV レイアウト (`VTQ 1.0`, `TuringQ TQ4`, `FITQ 1.0`, `NVFP4`/`MXFP4`, 4-bit `FP4-KV`)。
+- **ロスレス投機的デコーディング &amp; 階層化サービング** — ビット検証済みの `DFlash`/`DFlash-2`/`DMTP`/`DSpark`/`DFly2.1`、Paged Radix KV を用いた連続バッチング、3階層 `VRAM ↔ RAM ↔ SSD` オフロード。
 - **可逆的ハードウェアツール** — 標準ライブラリ + インライン PTX のみで構成された診断機能と、厳格な ECC 安全ガードを備えた揮発性ゼロフラッシュチューニング。
