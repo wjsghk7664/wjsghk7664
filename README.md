@@ -74,14 +74,16 @@ Prefer a lean, single-generation binary or independent video diffusion engine? A
 | **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | Model Utility | Zero-dependency pure-Python `FITQ 1.0` Engram / Lookup-Table assembler &amp; cryptographic verifier at SSD/NVMe speed (no GPU required) |
 | **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU Hardware Suite | Zero-dep inline-PTX diagnostics, Zero-SBE HBM2 cliff prober, zero-flash Soft-vBIOS/HBM2/NAFLL unlock &amp; thermal/ECC guard for V100 (`GV100`) |
 | **[gpu-gate-lite](https://github.com/wjsghk7664/gpu-gate-lite)** | Cloud GPU Check | 1-second zero-install Linux `nvidia-smi` sanity check for rented cloud GPUs (TDP caps, idle VRAM, throttle flags, PCIe lanes; `MIT`) |
+| **[gpu-roofline-calc](https://wjsghk7664.github.io/gpu-roofline-calc/)** | Web Calculator | Zero-install interactive browser VRAM, KV-cache, hardware roofline, and electricity cost calculator ([GitHub](https://github.com/wjsghk7664/gpu-roofline-calc)) |
 
 ---
 
-### Pre-Quantized Models, Simulators &amp; Community
+### Pre-Quantized Models, Simulators, Toolkits &amp; Community
 
 - **140+ Pre-Quantized Checkpoints &amp; 4 GPU Collections** (`VTQ 1.0`, `FITQ 1.0/128`, `NVFP4/MXFP4`, `DFlash-2`/`DMTP`): **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
-- **Interactive Setup Hub**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **XceedSimulator `v2.1.0`** (`61` GPUs, 4-Language UI): **[Web App](https://karwin7664-xceed-simulator.static.hf.space)** · **[GitHub](https://github.com/wjsghk7664/XceedSimulator)**
-- **Benchmarks &amp; Discussions**: **[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **Updates on X**: **[@CudaXceed](https://x.com/CudaXceed)** · **Support Multi-GPU Testing**: **[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
+- **Interactive Setup Hub**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **XceedSimulator `v2.1.0`** (`61` GPUs, 4-Language UI): **[Web App](https://karwin7664-xceed-simulator.static.hf.space)** · **[GitHub](https://github.com/wjsghk7664/XceedSimulator)** · **Web Roofline Calculator**: **[Live App](https://wjsghk7664.github.io/gpu-roofline-calc/)**
+- **Zero-Dependency Local-AI Toolkits &amp; Desktop Monitor (One-Time License)**: **[Complete Local-AI Server Bundle (`$7` / `$19` Team)](https://buy.polar.sh/polar_cl_heMQBNNvYCehHSRxexo3MEbbeOpRAwTxbMycj3KZCVO)** · **[GPU-Gate Pro (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)** · **[Local-LLM Ops Kit (`$5`)](https://buy.polar.sh/polar_cl_n5QW1tYVVbAvRNQeS3FZCcVgZ17Jsy57aOvRp0rrV0o)** · **Cyber Bunk &amp; Tea Salon Live PC Monitor**: **[Polar (`$4.99`)](https://buy.polar.sh/polar_cl_vA6AR3mcH1mP4FXR70U0cv1to5GOo35JBpK1136n7f0)** / **[itch.io (`$4.99`)](https://wjsghk7664.itch.io/cyber-bunk-tea-salon-live-monitor)** / **[BOOTH (`¥800`)](https://karwin.booth.pm/items/9533474)**
+- **Technical Writing &amp; Community**: **[Medium: The Hidden Cloud GPU Tax](https://medium.com/@karwin7664/the-hidden-cloud-gpu-tax-power-caps-deverified-hosts-and-why-i-never-rent-without-a-5-second-b85826b78391)** · **[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **X**: **[@CudaXceed](https://x.com/CudaXceed)** · **[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
 
 ---
 
