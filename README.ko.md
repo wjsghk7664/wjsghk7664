@@ -74,14 +74,16 @@ NVIDIA **5개 네이티브 아키텍처** — **Volta (`sm_70`)**, **Turing (`sm
 | **[fitq-engram-assembler](https://github.com/wjsghk7664/fitq-engram-assembler)** | 모델 유틸리티 | 외부 의존성 없는 순수 Python 기반 `FITQ 1.0` Engram 룩업 테이블 조립기 및 무결성 검증기 (GPU 불필요, SSD/NVMe 속도) |
 | **[volta-doctor](https://github.com/wjsghk7664/volta-doctor)** | GPU 하드웨어 툴킷 | Tesla V100(`GV100`)용 무의존성 인라인 PTX 진단, Zero-SBE HBM2 수율 프로버, 제로 플래시 Soft-vBIOS/HBM2/NAFLL 언락 및 온도/ECC 가드 |
 | **[gpu-gate-lite](https://github.com/wjsghk7664/gpu-gate-lite)** | 클라우드 GPU 점검 | 대여 Linux GPU의 전력 제한·유휴 VRAM·스로틀·PCIe 레인을 1초 만에 확인하는 무설치 `nvidia-smi` 스크립트 (`MIT`) |
+| **[gpu-roofline-calc](https://wjsghk7664.github.io/gpu-roofline-calc/)** | 웹 계산기 | 브라우저에서 바로 쓰는 무설치 VRAM·KV 캐시·하드웨어 루프라인·전기세 계산기 ([GitHub](https://github.com/wjsghk7664/gpu-roofline-calc)) |
 
 ---
 
-### 사전 양자화 모델, 시뮬레이터 &amp; 커뮤니티
+### 사전 양자화 모델, 시뮬레이터, 툴킷 &amp; 커뮤니티
 
 - **140+ 사전 양자화 모델 &amp; 4대 GPU 컬렉션** (`VTQ 1.0`, `FITQ 1.0/128`, `NVFP4/MXFP4`, `DFlash-2`/`DMTP`): **[huggingface.co/karwin7664](https://huggingface.co/karwin7664)**
-- **인터랙티브 셋업 허브**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **XceedSimulator `v2.1.0`** (`61`종 GPU, 4개국어 UI): **[웹 앱](https://karwin7664-xceed-simulator.static.hf.space)** · **[GitHub](https://github.com/wjsghk7664/XceedSimulator)**
-- **벤치마크 공유 &amp; 토론**: **[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **X 소식**: **[@CudaXceed](https://x.com/CudaXceed)** · **멀티-GPU 테스트 후원**: **[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
+- **인터랙티브 셋업 허브**: **[wjsghk7664.github.io/CUDAXceed](https://wjsghk7664.github.io/CUDAXceed/)** · **XceedSimulator `v2.1.0`** (`61`종 GPU, 4개국어 UI): **[웹 앱](https://karwin7664-xceed-simulator.static.hf.space)** · **[GitHub](https://github.com/wjsghk7664/XceedSimulator)** · **웹 루프라인 계산기**: **[바로 실행](https://wjsghk7664.github.io/gpu-roofline-calc/)**
+- **무의존 로컬 AI 서버 툴킷 &amp; PC 라이브 모니터 (1회 결제 영구 라이선스)**: **[Complete Local-AI Server Bundle (`$7` / 팀 `$19`)](https://buy.polar.sh/polar_cl_heMQBNNvYCehHSRxexo3MEbbeOpRAwTxbMycj3KZCVO)** · **[GPU-Gate Pro (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)** · **[Local-LLM Ops Kit (`$5`)](https://buy.polar.sh/polar_cl_n5QW1tYVVbAvRNQeS3FZCcVgZ17Jsy57aOvRp0rrV0o)** · **Cyber Bunk &amp; Tea Salon PC 라이브 모니터**: **[Polar (`$4.99`)](https://buy.polar.sh/polar_cl_vA6AR3mcH1mP4FXR70U0cv1to5GOo35JBpK1136n7f0)** / **[itch.io (`$4.99`)](https://wjsghk7664.itch.io/cyber-bunk-tea-salon-live-monitor)** / **[BOOTH (`¥800`)](https://karwin.booth.pm/items/9533474)**
+- **기술 아티클 &amp; 커뮤니티**: **[Medium: The Hidden Cloud GPU Tax](https://medium.com/@karwin7664/the-hidden-cloud-gpu-tax-power-caps-deverified-hosts-and-why-i-never-rent-without-a-5-second-b85826b78391)** · **[CUDAXceed Discussions](https://github.com/wjsghk7664/CUDAXceed/discussions)** · **X**: **[@CudaXceed](https://x.com/CudaXceed)** · **[GitHub Sponsors](https://github.com/sponsors/wjsghk7664)**
 
 ---
 
